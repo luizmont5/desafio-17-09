@@ -1,0 +1,11 @@
+Calendario =
+VAR MinData = MIN('Fato'[Data])
+VAR MaxData = MAX('Fato'[Data])
+RETURN
+ADDCOLUMNS(
+    CALENDAR(MinData, MaxData),
+    "Ano", YEAR([Date]),
+    "MesNum", MONTH([Date]),
+    "MesAno", FORMAT([Date], "MMM yyyy")
+)
+

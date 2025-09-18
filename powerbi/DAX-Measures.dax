@@ -1,0 +1,13 @@
+Total Valor := SUM('Fato'[Valor])
+
+Qtd Registros := COUNTROWS('Fato')
+
+Ticket Médio := DIVIDE([Total Valor], [Qtd Registros])
+
+Total Valor YTD := TOTALYTD([Total Valor], 'Calendario'[Date])
+
+Total Valor LY :=
+CALCULATE([Total Valor], DATEADD('Calendario'[Date], -1, YEAR))
+
+Var% vs LY := DIVIDE([Total Valor] - [Total Valor LY], [Total Valor LY])
+

@@ -1,0 +1,23 @@
+{
+  "name": "Estilo-Relatorio-Exemplo",
+  "textClasses": {
+    "title": { "fontSize": 16, "fontFace": "Segoe UI", "color": "#2B2B2B" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI", "color": "#333333" },
+    "callout": { "fontSize": 18, "fontFace": "Segoe UI", "color": "#222222" },
+    "label": { "fontSize": 11, "fontFace": "Segoe UI", "color": "#444444" }
+  },
+  "dataColors": [
+    "#2F7ED8", "#8BBC21", "#F45B5B", "#91E8E1", "#7798BF",
+    "#AAEEEE", "#FF0066", "#EEAAEE", "#55BF3B", "#DF5353"
+  ],
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [ { "show": true, "fontSize": 12 } ],
+        "labels": [ { "color": { "solid": { "color": "#444444" } } } ]
+      }
+    },
+    "card": { "*": { "color": [ { "textColor": { "solid": { "color": "#222222" } } } ] } }
+  }
+}
+
